@@ -1,0 +1,74 @@
+/* Login Page Background */
+.login-body {
+    background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+                url("posters/movie2.jpg");
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Login Box */
+.login-container {
+    background: #111;
+    padding: 40px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Headings */
+.login-container h1 {
+    color: #8230ff;
+    margin-bottom: 10px;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background: #222;
+    color: white;
+}
+
+.login-container input::placeholder {
+    color: #aaa;
+}
+
+/* Button */
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background: #8230ff;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background: #6b20e0;
+}
+
+/* Signup text */
+.signup-text {
+    margin-top: 15px;
+    color: gray;
+}
+
+.signup-text a {
+    color: #8230ff;
+    text-decoration: none;
+}

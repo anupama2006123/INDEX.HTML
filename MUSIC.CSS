@@ -1,0 +1,46 @@
+/* Page background */
+body {
+    margin: 0;
+    background-color: #000;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* ZEE5 header */
+header {
+    padding: 15px 30px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #e50914; /* ZEE5 red */
+}
+
+/* Music section box */
+.music-box {
+    width: 320px;
+    background: #111;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 30px;
+    box-shadow: 0 0 15px rgba(229, 9, 20, 0.6);
+}
+
+/* Song title */
+.music-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Audio player */
+.music-box audio {
+    width: 100%;
+    outline: none;
+    border-radius: 8px;
+}
+
+/* Hover effect */
+.music-box:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+    box-shadow: 0 0 25px rgba(229, 9, 20, 0.9);
+}
